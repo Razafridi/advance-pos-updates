@@ -2,10 +2,10 @@
 
 Official Windows installers and automatic update files for Advance POS.
 
-## Downloads
+## Download
 
-Installers will be published on the [Releases page](https://github.com/Razafridi/advance-pos-updates/releases).
+Download the Windows setup executable from the [latest release](https://github.com/Razafridi/advance-pos-updates/releases/latest).
 
-After installing an updater-enabled version, open **Settings > App Updates** to download and install future releases.
+Install the updater-enabled version manually once on existing PCs. Update the main PC before clients. Future releases can be downloaded and installed from **Settings > App Updates**.
 
 This repository contains distribution files only. Application source code is maintained separately.
